@@ -1,5 +1,4 @@
-# 只代理评论/动态 API：IP 属地走代理，直播/弹幕/视频/图片走 cn 直连
-api.bilibili.com
-api.vc.bilibili.com
-app.bilibili.com
-grpc.biliapi.net
++.biliapi.com
++.biliapi.net
++.bilibili.com
++.bilibili.net
