@@ -1,3 +1,5 @@
-+.amemv.com
-+.snssdk.com
-+.zijieapi.com
+# 只代理主 API：评论/发文 IP 属地走代理，直播/弹幕/视频/图片走 cn 直连
+aweme.snssdk.com
+api3-normal-c-lq.amemv.com
+api-core.amemv.com
+api.amemv.com
